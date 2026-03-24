@@ -101,7 +101,7 @@ Augmentation techniques were applied to improve generalization.
 ---
 
 ## 🔄 Related Project
-👉 CNN from Scratch Version: [Add Link Here]
+👉 CNN from Scratch Version: [https://github.com/AjinkyaKhalikar/cats-dog-classification-cnn.git]
 
 ---
 
